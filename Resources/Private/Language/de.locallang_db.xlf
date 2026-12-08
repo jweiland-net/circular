@@ -7,9 +7,9 @@
         <source>Circular</source>
         <target state="final">Rundschreiben</target>
       </trans-unit>
-      <trans-unit id="plugin.circular.description">
+      <trans-unit id="plugin.circular.description" approved="yes">
         <source>List and show circulars</source>
-        <target state="needs-translation">List and show circulars</target>
+        <target state="final">Rundschreiben auflisten und anzeigen</target>
       </trans-unit>
       <trans-unit id="tx_circular_domain_model_circular" approved="yes">
         <source>Circular</source>
